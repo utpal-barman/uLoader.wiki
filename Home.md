@@ -48,18 +48,3 @@ Yes, you can put a valid GIF, it'll do the rest.
 #### 1.0.0
 * A brand new plugin is updated.
 
-## Spread the word :hatched_chick:
-
-To learn more about me, join the conversation:
-- [LinkedIn](https://www.linkedin.com/in/utpal-barman/) 
-- [Skype](https://join.skype.com/invite/YKZe1ad0yuyK)
-- [Telegram](https://t.me/utpal_barman)
-- [Facebook](https://www.facebook.com/utpal777)
-- [Instragram](https://www.instagram.com/utpal_barman_/)
-
-
-
-
-
-
-
